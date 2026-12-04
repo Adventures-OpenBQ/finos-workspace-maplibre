@@ -1,0 +1,342 @@
+{
+  "manifestVersion": 1,
+  "id": "bdobb-maps",
+  "version": "0.2.2",
+  "name": "Maps",
+  "description": "MapLibre maps with inline data and bundled geography. External tiles, remote images and referenced map sources are unavailable in this FINOS edition.",
+  "publisher": {
+    "name": "SecretoftheUniverse.com LLC"
+  },
+  "host": {
+    "api": 1,
+    "afm": "0.11"
+  },
+  "entry": {
+    "module": "entry.js",
+    "styles": [
+      "entry.css"
+    ]
+  },
+  "contributes": {
+    "widgets": [
+      {
+        "id": "map",
+        "name": "Map",
+        "category": "Maps",
+        "handles": [
+          {
+            "type": "map",
+            "definition": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "lat": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "lon": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "city": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "country": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "state": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "label": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "value": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "size": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "height": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "radius": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "marker": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "markerColor": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "tag": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "category": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "meaning": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "time": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "title": {
+                  "type": "string",
+                  "maxLength": 256
+                },
+                "valueLabel": {
+                  "type": "string",
+                  "maxLength": 256
+                },
+                "props": {
+                  "type": "array",
+                  "maxItems": 32,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 128
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "imf-shipping-map",
+            "definition": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "lat": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "lon": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "city": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "country": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "state": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "label": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "value": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "size": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "height": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "radius": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "marker": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "markerColor": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "tag": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "category": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "meaning": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "time": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "title": {
+                  "type": "string",
+                  "maxLength": 256
+                },
+                "valueLabel": {
+                  "type": "string",
+                  "maxLength": 256
+                },
+                "props": {
+                  "type": "array",
+                  "maxItems": 32,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 128
+                  }
+                },
+                "shippingWidgetId": {
+                  "type": "string",
+                  "enum": [
+                    "economy_shipping_port_info_imf_obb_chart",
+                    "economy_shipping_chokepoint_info_imf_obb_chart"
+                  ],
+                  "maxLength": 64
+                }
+              }
+            }
+          },
+          {
+            "type": "imf-portwatch-map",
+            "definition": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "lat": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "lon": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "city": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "country": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "state": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "label": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "value": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "size": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "height": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "radius": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "marker": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "markerColor": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "tag": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "category": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "meaning": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "time": {
+                  "type": "string",
+                  "maxLength": 128
+                },
+                "title": {
+                  "type": "string",
+                  "maxLength": 256
+                },
+                "valueLabel": {
+                  "type": "string",
+                  "maxLength": 256
+                },
+                "props": {
+                  "type": "array",
+                  "maxItems": 32,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 128
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "permissions": [
+          "core:data:read",
+          "core:params:write",
+          "core:state:write"
+        ],
+        "model": {
+          "traits": {
+            "data": {
+              "bind": "data",
+              "access": "read"
+            },
+            "widgetData": {
+              "bind": "definition",
+              "access": "read"
+            },
+            "params": {
+              "bind": "params",
+              "access": "readwrite"
+            },
+            "theme": {
+              "bind": "theme",
+              "access": "read"
+            },
+            "state": {
+              "bind": "state",
+              "access": "readwrite"
+            }
+          }
+        },
+        "grid": {
+          "w": 20,
+          "h": 15,
+          "minW": 8,
+          "minH": 8
+        },
+        "description": "MapLibre maps with inline data and bundled geography. External tiles, remote images and referenced map sources are unavailable in this FINOS edition."
+      }
+    ]
+  }
+}

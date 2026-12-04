@@ -1,0 +1,50 @@
+{
+  "maps_points": {
+    "name": "Map - Points",
+    "description": "Points from rows, coloured by revenue and sized by headcount: placed by lat and lon, or by the name of a city (synthetic).",
+    "category": "Maps",
+    "type": "map",
+    "endpoint": "maps_points",
+    "gridData": {
+      "w": 20,
+      "h": 13
+    },
+    "params": [
+      {
+        "paramName": "place_by",
+        "label": "Place by",
+        "description": "What places a row: its coordinates (US stores), or the name of its city (offices worldwide)",
+        "type": "text",
+        "value": "coordinates",
+        "options": [
+          {
+            "label": "Latitude and longitude",
+            "value": "coordinates"
+          },
+          {
+            "label": "City name",
+            "value": "city"
+          }
+        ]
+      }
+    ],
+    "data": {
+      "map": {
+        "lat": "lat",
+        "lon": "lon",
+        "city": "city",
+        "country": "country",
+        "label": "city",
+        "value": "revenue_musd",
+        "size": "headcount",
+        "props": [
+          "state",
+          "country",
+          "format",
+          "opened"
+        ],
+        "valueLabel": "Revenue (USD m, synthetic)"
+      }
+    }
+  }
+}

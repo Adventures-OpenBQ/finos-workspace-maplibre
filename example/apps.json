@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Reference Maps example",
+    "tabs": {
+      "maps": {
+        "id": "maps",
+        "name": "Maps",
+        "layout": [
+          {
+            "i": "maps_points",
+            "x": 0,
+            "y": 2,
+            "w": 20,
+            "h": 13,
+            "state": {
+              "params": {
+                "place_by": "coordinates"
+              }
+            },
+            "groups": []
+          }
+        ]
+      }
+    }
+  }
+]

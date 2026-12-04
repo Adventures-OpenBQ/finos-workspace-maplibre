@@ -1,0 +1,853 @@
+{
+  "economy_shipping_port_info_imf_obb_chart": {
+    "name": "Port Info (Chart)",
+    "description": "General information and statistics about global ports.",
+    "category": "IMF Utilities",
+    "endpoint": "/api/v1/economy/shipping/port_info",
+    "params": [
+      {
+        "label": "Continent",
+        "description": "Filter by continent. This parameter is ignored when a `country` is provided.",
+        "type": "text",
+        "show": true,
+        "options": [
+          {
+            "label": "North America",
+            "value": "north_america"
+          },
+          {
+            "label": "Europe",
+            "value": "europe"
+          },
+          {
+            "label": "Asia & Pacific",
+            "value": "asia_pacific"
+          },
+          {
+            "label": "South America",
+            "value": "south_america"
+          },
+          {
+            "label": "Africa",
+            "value": "africa"
+          }
+        ],
+        "paramName": "continent"
+      },
+      {
+        "label": "Country",
+        "description": "Filter by country. This parameter supersedes `continent` if both are provided.",
+        "type": "text",
+        "value": "USA",
+        "show": true,
+        "options": [
+          {
+            "label": "Aruba",
+            "value": "ABW"
+          },
+          {
+            "label": "Angola",
+            "value": "AGO"
+          },
+          {
+            "label": "Anguilla",
+            "value": "AIA"
+          },
+          {
+            "label": "Albania",
+            "value": "ALB"
+          },
+          {
+            "label": "United Arab Emirates",
+            "value": "ARE"
+          },
+          {
+            "label": "Argentina",
+            "value": "ARG"
+          },
+          {
+            "label": "American Samoa",
+            "value": "ASM"
+          },
+          {
+            "label": "Antigua and Barbuda",
+            "value": "ATG"
+          },
+          {
+            "label": "Australia",
+            "value": "AUS"
+          },
+          {
+            "label": "Azerbaijan",
+            "value": "AZE"
+          },
+          {
+            "label": "Belgium",
+            "value": "BEL"
+          },
+          {
+            "label": "Benin",
+            "value": "BEN"
+          },
+          {
+            "label": "Bonaire, Saint Eustatius and Saba",
+            "value": "BES"
+          },
+          {
+            "label": "Bangladesh",
+            "value": "BGD"
+          },
+          {
+            "label": "Bulgaria",
+            "value": "BGR"
+          },
+          {
+            "label": "Bahrain",
+            "value": "BHR"
+          },
+          {
+            "label": "The Bahamas",
+            "value": "BHS"
+          },
+          {
+            "label": "Saint-Barth\u00e9lemy",
+            "value": "BLM"
+          },
+          {
+            "label": "Belize",
+            "value": "BLZ"
+          },
+          {
+            "label": "Brazil",
+            "value": "BRA"
+          },
+          {
+            "label": "Barbados",
+            "value": "BRB"
+          },
+          {
+            "label": "Brunei Darussalam",
+            "value": "BRN"
+          },
+          {
+            "label": "Canada",
+            "value": "CAN"
+          },
+          {
+            "label": "Chile",
+            "value": "CHL"
+          },
+          {
+            "label": "China",
+            "value": "CHN"
+          },
+          {
+            "label": "C\u00f4te d'Ivoire",
+            "value": "CIV"
+          },
+          {
+            "label": "Cameroon",
+            "value": "CMR"
+          },
+          {
+            "label": "Democratic Republic of the Congo",
+            "value": "COD"
+          },
+          {
+            "label": "Republic of Congo",
+            "value": "COG"
+          },
+          {
+            "label": "Cook Islands",
+            "value": "COK"
+          },
+          {
+            "label": "Colombia",
+            "value": "COL"
+          },
+          {
+            "label": "Comoros",
+            "value": "COM"
+          },
+          {
+            "label": "Cabo Verde",
+            "value": "CPV"
+          },
+          {
+            "label": "Costa Rica",
+            "value": "CRI"
+          },
+          {
+            "label": "Cuba",
+            "value": "CUB"
+          },
+          {
+            "label": "Cura\u00e7ao",
+            "value": "CUW"
+          },
+          {
+            "label": "Cayman Islands",
+            "value": "CYM"
+          },
+          {
+            "label": "Cyprus",
+            "value": "CYP"
+          },
+          {
+            "label": "Germany",
+            "value": "DEU"
+          },
+          {
+            "label": "Djibouti",
+            "value": "DJI"
+          },
+          {
+            "label": "Dominica",
+            "value": "DMA"
+          },
+          {
+            "label": "Denmark",
+            "value": "DNK"
+          },
+          {
+            "label": "Dominican Republic",
+            "value": "DOM"
+          },
+          {
+            "label": "Algeria",
+            "value": "DZA"
+          },
+          {
+            "label": "Ecuador",
+            "value": "ECU"
+          },
+          {
+            "label": "Egypt",
+            "value": "EGY"
+          },
+          {
+            "label": "Eritrea",
+            "value": "ERI"
+          },
+          {
+            "label": "Spain",
+            "value": "ESP"
+          },
+          {
+            "label": "Estonia",
+            "value": "EST"
+          },
+          {
+            "label": "Finland",
+            "value": "FIN"
+          },
+          {
+            "label": "Fiji",
+            "value": "FJI"
+          },
+          {
+            "label": "France",
+            "value": "FRA"
+          },
+          {
+            "label": "Faroe Islands",
+            "value": "FRO"
+          },
+          {
+            "label": "Micronesia",
+            "value": "FSM"
+          },
+          {
+            "label": "Gabon",
+            "value": "GAB"
+          },
+          {
+            "label": "United Kingdom",
+            "value": "GBR"
+          },
+          {
+            "label": "Georgia",
+            "value": "GEO"
+          },
+          {
+            "label": "Ghana",
+            "value": "GHA"
+          },
+          {
+            "label": "Gibraltar",
+            "value": "GIB"
+          },
+          {
+            "label": "Guinea",
+            "value": "GIN"
+          },
+          {
+            "label": "Guadeloupe",
+            "value": "GLP"
+          },
+          {
+            "label": "The Gambia",
+            "value": "GMB"
+          },
+          {
+            "label": "Guinea-Bissau",
+            "value": "GNB"
+          },
+          {
+            "label": "Equatorial Guinea",
+            "value": "GNQ"
+          },
+          {
+            "label": "Greece",
+            "value": "GRC"
+          },
+          {
+            "label": "Grenada",
+            "value": "GRD"
+          },
+          {
+            "label": "Guatemala",
+            "value": "GTM"
+          },
+          {
+            "label": "French Guiana",
+            "value": "GUF"
+          },
+          {
+            "label": "Guam",
+            "value": "GUM"
+          },
+          {
+            "label": "Guyana",
+            "value": "GUY"
+          },
+          {
+            "label": "Hong Kong SAR",
+            "value": "HKG"
+          },
+          {
+            "label": "Honduras",
+            "value": "HND"
+          },
+          {
+            "label": "Croatia",
+            "value": "HRV"
+          },
+          {
+            "label": "Haiti",
+            "value": "HTI"
+          },
+          {
+            "label": "Indonesia",
+            "value": "IDN"
+          },
+          {
+            "label": "India",
+            "value": "IND"
+          },
+          {
+            "label": "Ireland",
+            "value": "IRL"
+          },
+          {
+            "label": "Iran",
+            "value": "IRN"
+          },
+          {
+            "label": "Iraq",
+            "value": "IRQ"
+          },
+          {
+            "label": "Iceland",
+            "value": "ISL"
+          },
+          {
+            "label": "Israel",
+            "value": "ISR"
+          },
+          {
+            "label": "Italy",
+            "value": "ITA"
+          },
+          {
+            "label": "Jamaica",
+            "value": "JAM"
+          },
+          {
+            "label": "Jordan",
+            "value": "JOR"
+          },
+          {
+            "label": "Japan",
+            "value": "JPN"
+          },
+          {
+            "label": "Kazakhstan",
+            "value": "KAZ"
+          },
+          {
+            "label": "Kenya",
+            "value": "KEN"
+          },
+          {
+            "label": "Cambodia",
+            "value": "KHM"
+          },
+          {
+            "label": "Kiribati",
+            "value": "KIR"
+          },
+          {
+            "label": "St. Kitts and Nevis",
+            "value": "KNA"
+          },
+          {
+            "label": "Korea",
+            "value": "KOR"
+          },
+          {
+            "label": "Kuwait",
+            "value": "KWT"
+          },
+          {
+            "label": "Lebanon",
+            "value": "LBN"
+          },
+          {
+            "label": "Liberia",
+            "value": "LBR"
+          },
+          {
+            "label": "Libya",
+            "value": "LBY"
+          },
+          {
+            "label": "St. Lucia",
+            "value": "LCA"
+          },
+          {
+            "label": "Sri Lanka",
+            "value": "LKA"
+          },
+          {
+            "label": "Lithuania",
+            "value": "LTU"
+          },
+          {
+            "label": "Latvia",
+            "value": "LVA"
+          },
+          {
+            "label": "Macao SAR",
+            "value": "MAC"
+          },
+          {
+            "label": "Saint Martin",
+            "value": "MAF"
+          },
+          {
+            "label": "Morocco",
+            "value": "MAR"
+          },
+          {
+            "label": "Moldova",
+            "value": "MDA"
+          },
+          {
+            "label": "Madagascar",
+            "value": "MDG"
+          },
+          {
+            "label": "Maldives",
+            "value": "MDV"
+          },
+          {
+            "label": "Mexico",
+            "value": "MEX"
+          },
+          {
+            "label": "Marshall Islands",
+            "value": "MHL"
+          },
+          {
+            "label": "Malta",
+            "value": "MLT"
+          },
+          {
+            "label": "Myanmar",
+            "value": "MMR"
+          },
+          {
+            "label": "Montenegro",
+            "value": "MNE"
+          },
+          {
+            "label": "Northern Mariana Islands",
+            "value": "MNP"
+          },
+          {
+            "label": "Mozambique",
+            "value": "MOZ"
+          },
+          {
+            "label": "Mauritania",
+            "value": "MRT"
+          },
+          {
+            "label": "Montserrat",
+            "value": "MSR"
+          },
+          {
+            "label": "Martinique",
+            "value": "MTQ"
+          },
+          {
+            "label": "Mauritius",
+            "value": "MUS"
+          },
+          {
+            "label": "Malaysia",
+            "value": "MYS"
+          },
+          {
+            "label": "Mayotte",
+            "value": "MYT"
+          },
+          {
+            "label": "Namibia",
+            "value": "NAM"
+          },
+          {
+            "label": "New Caledonia",
+            "value": "NCL"
+          },
+          {
+            "label": "Nigeria",
+            "value": "NGA"
+          },
+          {
+            "label": "Nicaragua",
+            "value": "NIC"
+          },
+          {
+            "label": "The Netherlands",
+            "value": "NLD"
+          },
+          {
+            "label": "Norway",
+            "value": "NOR"
+          },
+          {
+            "label": "Nauru",
+            "value": "NRU"
+          },
+          {
+            "label": "New Zealand",
+            "value": "NZL"
+          },
+          {
+            "label": "Oman",
+            "value": "OMN"
+          },
+          {
+            "label": "Pakistan",
+            "value": "PAK"
+          },
+          {
+            "label": "Panama",
+            "value": "PAN"
+          },
+          {
+            "label": "Peru",
+            "value": "PER"
+          },
+          {
+            "label": "Philippines",
+            "value": "PHL"
+          },
+          {
+            "label": "Palau",
+            "value": "PLW"
+          },
+          {
+            "label": "Papua New Guinea",
+            "value": "PNG"
+          },
+          {
+            "label": "Poland",
+            "value": "POL"
+          },
+          {
+            "label": "Puerto Rico",
+            "value": "PRI"
+          },
+          {
+            "label": "Portugal",
+            "value": "PRT"
+          },
+          {
+            "label": "French Polynesia",
+            "value": "PYF"
+          },
+          {
+            "label": "Qatar",
+            "value": "QAT"
+          },
+          {
+            "label": "R\u00e9union",
+            "value": "REU"
+          },
+          {
+            "label": "Romania",
+            "value": "ROU"
+          },
+          {
+            "label": "Russian Federation",
+            "value": "RUS"
+          },
+          {
+            "label": "Saudi Arabia",
+            "value": "SAU"
+          },
+          {
+            "label": "Sudan",
+            "value": "SDN"
+          },
+          {
+            "label": "Senegal",
+            "value": "SEN"
+          },
+          {
+            "label": "Singapore",
+            "value": "SGP"
+          },
+          {
+            "label": "Solomon Islands",
+            "value": "SLB"
+          },
+          {
+            "label": "Sierra Leone",
+            "value": "SLE"
+          },
+          {
+            "label": "El Salvador",
+            "value": "SLV"
+          },
+          {
+            "label": "Somalia",
+            "value": "SOM"
+          },
+          {
+            "label": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+            "value": "STP"
+          },
+          {
+            "label": "Suriname",
+            "value": "SUR"
+          },
+          {
+            "label": "Slovenia",
+            "value": "SVN"
+          },
+          {
+            "label": "Sweden",
+            "value": "SWE"
+          },
+          {
+            "label": "Sint Maarten",
+            "value": "SXM"
+          },
+          {
+            "label": "Seychelles",
+            "value": "SYC"
+          },
+          {
+            "label": "Syria",
+            "value": "SYR"
+          },
+          {
+            "label": "Turks and Caicos Islands",
+            "value": "TCA"
+          },
+          {
+            "label": "Togo",
+            "value": "TGO"
+          },
+          {
+            "label": "Thailand",
+            "value": "THA"
+          },
+          {
+            "label": "Turkmenistan",
+            "value": "TKM"
+          },
+          {
+            "label": "Timor-Leste",
+            "value": "TLS"
+          },
+          {
+            "label": "Tonga",
+            "value": "TON"
+          },
+          {
+            "label": "Trinidad and Tobago",
+            "value": "TTO"
+          },
+          {
+            "label": "Tunisia",
+            "value": "TUN"
+          },
+          {
+            "label": "T\u00fcrkiye",
+            "value": "TUR"
+          },
+          {
+            "label": "Tuvalu",
+            "value": "TUV"
+          },
+          {
+            "label": "Taiwan Province of China",
+            "value": "TWN"
+          },
+          {
+            "label": "Tanzania",
+            "value": "TZA"
+          },
+          {
+            "label": "Ukraine",
+            "value": "UKR"
+          },
+          {
+            "label": "Uruguay",
+            "value": "URY"
+          },
+          {
+            "label": "United States",
+            "value": "USA"
+          },
+          {
+            "label": "St. Vincent and the Grenadines",
+            "value": "VCT"
+          },
+          {
+            "label": "Venezuela",
+            "value": "VEN"
+          },
+          {
+            "label": "British Virgin Islands",
+            "value": "VGB"
+          },
+          {
+            "label": "United States Virgin Islands",
+            "value": "VIR"
+          },
+          {
+            "label": "Vietnam",
+            "value": "VNM"
+          },
+          {
+            "label": "Vanuatu",
+            "value": "VUT"
+          },
+          {
+            "label": "Samoa",
+            "value": "WSM"
+          },
+          {
+            "label": "Yemen",
+            "value": "YEM"
+          },
+          {
+            "label": "South Africa",
+            "value": "ZAF"
+          }
+        ],
+        "paramName": "country",
+        "style": {
+          "popupWidth": 350
+        }
+      },
+      {
+        "label": "Port Code",
+        "description": "Dummy parameter for widget grouping.",
+        "type": "text",
+        "value": "port786",
+        "show": true,
+        "paramName": "port_code"
+      },
+      {
+        "label": "Limit",
+        "description": "Limit the number of results returned. Limit is determined by the annual average number of vessels transiting through the port. If not provided, all ports are returned.",
+        "type": "number",
+        "show": true,
+        "paramName": "limit"
+      },
+      {
+        "paramName": "provider",
+        "value": "imf",
+        "show": false,
+        "type": "text"
+      },
+      {
+        "paramName": "chart",
+        "label": "Chart",
+        "description": "Returns chart",
+        "value": true,
+        "type": "boolean",
+        "show": false
+      }
+    ],
+    "gridData": {
+      "w": 40,
+      "h": 22
+    },
+    "source": [
+      "UN Global Platform; IMF PortWatch"
+    ],
+    "subCategory": "Port Watch",
+    "type": "imf-shipping-map",
+    "data": {
+      "dataKey": "chart.content",
+      "imf-shipping-map": {
+        "shippingWidgetId": "economy_shipping_port_info_imf_obb_chart"
+      }
+    }
+  },
+  "economy_shipping_chokepoint_info_imf_obb_chart": {
+    "name": "Global Maritime Chokepoints (Chart)",
+    "description": "Global maritime chokepoints are narrow channels along popular shipping routes.",
+    "category": "IMF Utilities",
+    "endpoint": "/api/v1/economy/shipping/chokepoint_info",
+    "params": [
+      {
+        "paramName": "provider",
+        "value": "imf",
+        "show": false,
+        "type": "text"
+      },
+      {
+        "paramName": "chart",
+        "label": "Chart",
+        "description": "Returns chart",
+        "value": true,
+        "type": "boolean",
+        "show": false
+      }
+    ],
+    "gridData": {
+      "w": 40,
+      "h": 22
+    },
+    "source": [
+      "UN Global Platform; IMF PortWatch"
+    ],
+    "subCategory": "Port Watch",
+    "type": "imf-shipping-map",
+    "data": {
+      "dataKey": "chart.content",
+      "imf-shipping-map": {
+        "shippingWidgetId": "economy_shipping_chokepoint_info_imf_obb_chart"
+      }
+    }
+  }
+}
